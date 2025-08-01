@@ -17,3 +17,12 @@
 ### Betav0.4
 - & 修改Footer
 - ! 添加PRIVACY.html, TERMofSERVICE.html
+## v0.2.2
+### Betav0.1
+- ! 新增多項頁面
+- & 修復index. team頁面的CSS
+- ! 404 page
+- ! 404 CSS美化
+- % team.html移至team/並改名index
+### **BugFixedVersion(1)**
+- & 修復路徑
